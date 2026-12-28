@@ -8,7 +8,7 @@ class Solution {
             long[] nextDp = new long[k];
             int rem = num % k;
             
-            // A new subarray starting and ending at the current element
+           
             nextDp[rem]++;
             
             // Extend all previous subarrays ending at the previous index
