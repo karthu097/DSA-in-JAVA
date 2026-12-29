@@ -7,7 +7,7 @@ class Solution {
             }else{
                 set.add(nums[i]);
             }
-        }
+         }
         return false;
          }
 }
